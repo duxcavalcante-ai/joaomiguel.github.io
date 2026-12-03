@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Site pessoal de João Miguel Cavalcante Maioli Menezes. Design de templates de sites, apresentação e contato.">
+  <title>João Miguel Cavalcante Maioli Menezes — Design de templates de sites</title>
+  <style>
+    :root { --paper:#f8f6f0; --ink:#20221f; --line:#c7c6be; --orange:#ff693b; }
+    * { box-sizing:border-box }
+    body { margin:0; background:var(--paper); color:var(--ink); font:1rem/1.55 Arial,Helvetica,sans-serif }
+    a { color:inherit; text-underline-offset:.3em }
+    a:focus-visible,summary:focus-visible { outline:3px solid #2758b4; outline-offset:5px }
+    .wrap { max-width:88rem; width:90%; margin:auto }
+    header,nav,footer,.section-head { display:flex; align-items:center; justify-content:space-between; gap:1rem }
+    header { min-height:5rem; border-bottom:1px solid var(--ink) }
+    nav { gap:clamp(.85rem,3vw,3rem) }
+    nav a,.brand { text-decoration:none }
+    nav a:hover { text-decoration:underline }
+    .brand { font:bold 2rem/1 Georgia,serif; letter-spacing:-.12em }
+    .brand span { color:#be411b }
+    .hero { padding:clamp(2.5rem,6vw,6rem) 0; display:grid; grid-template-columns:1fr .88fr; align-items:center; gap:6% }
+    .label { text-transform:uppercase; font: .81rem/1.5 "Courier New",monospace; letter-spacing:.11em }
+    h1,h2,h3,p,figure { margin:0 }
+    h1,h2,h3 { font-weight:400 }
+    h1 { font:normal clamp(3rem,6.6vw,6.6rem)/.98 Georgia,serif; letter-spacing:-.065em; margin:1.6rem 0 }
+    h1 i { font-weight:400 }
+    .intro { max-width:28rem; font-size:clamp(1.1rem,1.55vw,1.4rem) }
+    .button { display:inline-block; background:var(--ink); color:white; padding:.8rem 1.3rem; border-radius:3rem; text-decoration:none; margin-top:1.7rem }
+    .button:hover { background:#423e38 }
+    .poster { position:relative; isolation:isolate; overflow:hidden; background:var(--orange); aspect-ratio:1.18; padding:4%; display:grid; align-content:space-between }
+    .poster::before { content:""; position:absolute; z-index:-1; width:81%; height:140%; top:16%; left:36%; transform:rotate(32deg); border-radius:50% 50% 0 0; background:repeating-radial-gradient(ellipse at 50% 100%,#232621 0 4%,transparent 4.3% 8%) }
+    .poster b { font:italic clamp(3rem,6.5vw,7rem)/1 Georgia,serif; letter-spacing:-.09em }
+    .poster small { justify-self:start; background:var(--orange); padding:0 .25rem; font-family:monospace }
+    section { scroll-margin-top:1rem }
+    .about { border-top:1px solid var(--ink); padding:2rem 0 4rem }
+    h2 { font:normal clamp(2.1rem,4vw,4rem)/1.1 Georgia,serif; letter-spacing:-.055em }
+    .about { display:grid; grid-template-columns:1fr 1.4fr; gap:2rem }
+    .about p { max-width:40rem; font-size:1.22rem }
+    .contact { background:var(--ink); color:var(--paper); padding:3rem 0 }
+    .contact h2 { margin-bottom:1.4rem }
+    footer { border-top:1px solid #777; margin-top:3rem; padding-top:1rem; font-size:.88rem }
+    @media(max-width:680px) { header { min-height:4rem } .hero,.grid,.about { grid-template-columns:1fr; gap:2rem } .poster { aspect-ratio:1.65 } .grid { gap:2.4rem } .section-head { display:block } .section-head p { margin-top:.5rem } }
+  </style>
+</head>
+<body id="inicio">
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#inicio" aria-label="João Miguel, início">jm<span>.</span></a>
+      <nav aria-label="Principal"><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="nome">
+        <div>
+          <p class="label">Design de templates de sites</p>
+          <h1 id="nome">João Miguel <i>Cavalcante Maioli Menezes</i></h1>
+          <a class="button" href="#contato">Entre em contato</a>
+        </div>
+        <div class="poster" aria-hidden="true"><b>jm.</b></div>
+      </section>
+      <section id="sobre" class="about">
+        <h2>Sobre mim</h2>
+        <p>Sou uma pessoa proativa e em busca de crescimento pessoal.</p>
+      </section>
+    </main>
+  </div>
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <h2>Vamos conversar?</h2>
+      <a href="mailto:mai0l1@hotmail.com">mai0l1@hotmail.com</a>
+      <footer><span>João Miguel</span><a href="#inicio">Voltar ao início</a></footer>
+    </div>
+  </section>
+</body>
+</html>
